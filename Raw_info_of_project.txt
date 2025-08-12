@@ -1,0 +1,55 @@
+info:
+
+objective: To make a clock skipping the specific second and minute.
+
+Introduction:
+
+A digital clock is a type of timekeeping device that displays the current time in a digital format, typically using numbers and sometimes symbols. Here is some basic information about digital clocks:
+
+Display Format: Digital clocks display the time in a numerical format, typically using digits (0-9) to represent hours, minutes, and sometimes seconds. The numbers change to indicate the current time.
+
+Accuracy: Digital clocks are known for their high accuracy in timekeeping. They are often powered by quartz crystal oscillators, which vibrate at a precise frequency, allowing them to keep time with great accuracy.
+
+Power Source: Digital clocks are usually powered by electricity, batteries, or a combination of both. Wall-mounted digital clocks are often connected to the electrical grid, while smaller ones, like alarm clocks, may run on batteries.
+
+Display Types: There are different types of digital clock displays, including LED (Light Emitting Diode), LCD (Liquid Crystal Display), and OLED (Organic Light Emitting Diode). Each type has its advantages in terms of energy efficiency, visibility, and size.
+
+Features: Modern digital clocks often come with additional features beyond just displaying the time. These features may include alarms, snooze functions, date displays, temperature readings, and backlighting for nighttime visibility.
+
+Variety of Designs: Digital clocks come in various designs and sizes to suit different needs and preferences. They can be found in alarm clock form, wall clocks, desk clocks, and even integrated into various electronic devices like microwave ovens and smartphones.
+
+Synchronization: Some digital clocks can synchronize with external time sources, such as atomic clocks or internet time servers, to maintain a high level of accuracy. This is particularly important in applications like aviation, where precise timekeeping is essential.
+
+Applications: Digital clocks are widely used in both residential and commercial settings. They can be found in homes, offices, schools, transportation systems, and many other places where timekeeping is important.
+
+Overall, digital clocks have become a ubiquitous and reliable way to keep track of time, offering both accuracy and convenience in a variety of settings.
+
+
+
+A 7-segment display decoder is an electronic circuit that translates binary or BCD (Binary Coded Decimal) inputs into signals that illuminate a 7-segment LED (Light Emitting Diode) display. Each of the seven segments on the display represents a numerical digit (0-9) or other characters (like A-F for hexadecimal). The decoder takes input data and activates specific segments to display the corresponding digit or symbol. It's commonly used in digital devices like calculators, digital clocks, and digital meters to visually represent numeric information. The decoder simplifies the process of driving 7-segment displays, making it easier to showcase numerical values in a clear and readable format.
+
+A digital counter is an electronic circuit or device used to count events or occurrences in a digital format. It typically employs flip-flops or other digital logic elements to keep track of the number of input signals or pulses it receives. Digital counters can count up or down, and they come in various configurations, such as binary or BCD (Binary Coded Decimal). They find wide applications in areas like electronics, automation, and computing, including tasks like frequency measurement, timekeeping, and controlling sequential processes. Digital counters offer precise and efficient counting capabilities, making them essential components in various electronic systems and instruments.
+
+
+Tables:
+
+truth table for 7 seg display decoder from 0-9:
+
+k map:
+
+truth table for 7 seg display decoder from 0-5:
+
+k map:
+
+truth table for 7 seg display decoder from 0-2:
+
+k map:
+
+truth table for 7 seg display decoder from 0-9:
+
+k map:
+
+truth table for 7 seg display decoder from 0-9:
+
+k map:
+
